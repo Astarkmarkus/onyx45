@@ -1,0 +1,76 @@
+/* ONYX45 editorial refinements — December 2026 */
+.bd-honour-code{
+  list-style:none!important;
+  padding:0!important;
+  margin:34px 0 0!important;
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 38px!important;
+  border-top:1px solid var(--line);
+}
+.bd-honour-code li{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start;
+  gap:8px!important;
+  min-width:0;
+  padding:19px 0 20px!important;
+  margin:0!important;
+  border-bottom:1px solid var(--line);
+  list-style:none!important;
+}
+.bd-honour-code strong{
+  display:block;
+  font-size:15px!important;
+  line-height:1.35;
+  letter-spacing:.025em;
+  color:var(--accent)!important;
+  font-weight:700;
+}
+.bd-honour-code span{
+  display:block;
+  font-size:14px!important;
+  line-height:1.7!important;
+  color:var(--muted)!important;
+}
+.bd-process{
+  box-sizing:border-box;
+  padding:clamp(58px,8vw,100px) clamp(26px,5.5vw,76px)!important;
+  background:var(--onyx-bordeaux)!important;
+  color:var(--onyx-ivory)!important;
+  --text:var(--onyx-ivory);
+  --muted:#e8dce0;
+  --accent:var(--onyx-taupe);
+  --line:#896b73;
+  overflow:hidden;
+}
+.bd-process>.eyebrow{color:var(--onyx-taupe)!important;display:block;margin-bottom:28px;line-height:1.7}
+.bd-process h2{
+  color:var(--onyx-ivory)!important;
+  max-width:15ch;
+  font-size:clamp(40px,6.2vw,78px)!important;
+  line-height:1.06!important;
+  letter-spacing:-.04em!important;
+  margin:0 0 34px!important;
+  overflow-wrap:normal;
+  hyphens:none;
+}
+.bd-process .lead{
+  max-width:62ch;
+  color:#e8dce0!important;
+  font-size:clamp(16px,1.8vw,20px)!important;
+  line-height:1.85!important;
+  margin:0 0 38px!important;
+}
+.bd-process .text-link{color:var(--onyx-ivory)!important}
+.bd-process .text-link:hover{color:#fff!important}
+@media(max-width:760px){
+  .bd-honour-code{grid-template-columns:1fr!important;gap:0!important;margin-top:28px!important}
+  .bd-honour-code li{padding:17px 0 18px!important}
+  .bd-honour-code strong{font-size:15px!important}
+  .bd-honour-code span{font-size:14px!important}
+  .bd-process{padding:54px 25px 58px!important}
+  .bd-process>.eyebrow{margin-bottom:22px}
+  .bd-process h2{font-size:clamp(36px,8.5vw,54px)!important;line-height:1.08!important;max-width:13ch;margin-bottom:26px!important}
+  .bd-process .lead{font-size:16px!important;line-height:1.8!important;margin-bottom:30px!important}
+}
